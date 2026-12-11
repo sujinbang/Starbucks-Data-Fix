@@ -1,0 +1,36 @@
+version: 2
+
+models:
+  - name: stg_sbux_comps
+    description: 분기당 1행. 미국/북미/글로벌 기존점 매출·주문·객단가 변화율 (전년 동기 대비 %)
+    columns:
+      - name: fiscal_quarter
+        data_tests: [unique, not_null]
+      - name: quarter_end
+        data_tests: [unique, not_null]
+      - name: quarter
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4]
+                quote: false
+      - name: sales_pct
+        data_tests: [not_null]
+      - name: orders_pct
+        data_tests: [not_null]
+      - name: avg_bill_pct
+        data_tests: [not_null]
+      - name: na_sales_pct
+        data_tests: [not_null]
+      - name: na_orders_pct
+        data_tests: [not_null]
+      - name: na_avg_bill_pct
+        data_tests: [not_null]
+      - name: global_avg_bill_pct
+        description: FY2025 Q4는 발표문 첫 줄에 객단가 언급이 없어 비어 있음 (0%로 추정, 미확인)
+        data_tests:
+          - not_null:
+              config:
+                severity: warn   # 알려진 빈 값: 실패 대신 경고만
+      - name: source_url
+        data_tests: [unique, not_null]

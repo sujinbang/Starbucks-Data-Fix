@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    description: build_data.py 가 SEC 8-K 실적발표(Exhibit 99.1)에서 만든 분기별 CSV
+    meta:
+      external_location: "read_csv_auto('{name}.csv')"   # dbt-duckdb: CSV를 테이블처럼 바로 읽기
+    tables:
+      - name: starbucks_quarterly_comps

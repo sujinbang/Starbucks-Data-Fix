@@ -1,0 +1,17 @@
+name: starbucks
+version: "1.0.0"
+config-version: 2
+profile: starbucks
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  starbucks:
+    staging:
+      +materialized: view    # 원본을 정리만 하는 층: 가볍게 view
+    marts:
+      +materialized: table   # 분석 결과 층: table로 저장 (DBeaver/대시보드에서 바로 조회)

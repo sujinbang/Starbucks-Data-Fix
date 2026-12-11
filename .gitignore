@@ -1,0 +1,24 @@
+target/
+dbt_packages/
+logs/
+*.duckdb.wal
+.venv-airflow/
+airflow/*.db
+airflow/logs/
+airflow/airflow.cfg
+airflow/*.generated
+data/raw/
+.venv/
+airflow/*.db-*
+
+# 상표·저작권 이미지 (로컬 전용)
+참고이미지.png
+참고이미지_스타벅스.png
+스벅마크.png
+스벅마크_white.png
+
+# DuckDB 파일 (dbt build 로 다시 생성)
+*.duckdb
+
+.DS_Store
+.user.yml

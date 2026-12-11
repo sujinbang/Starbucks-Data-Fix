@@ -1,0 +1,16 @@
+fiscal_quarter,fiscal_year,quarter,quarter_end,release_date,us_comp_pct,us_transactions_pct,us_ticket_pct,na_comp_pct,na_transactions_pct,na_ticket_pct,global_comp_pct,global_transactions_pct,global_ticket_pct,source_url
+FY2023 Q1,2023,1,2023-01-01,2023-02-02,10.0,1.0,9.0,10.0,1.0,9.0,5.0,-2.0,7.0,https://www.sec.gov/Archives/edgar/data/829224/000082922423000015/sbux-112023xexhibit991.htm
+FY2023 Q2,2023,2,2023-04-02,2023-05-02,12.0,6.0,6.0,12.0,6.0,5.0,11.0,6.0,4.0,https://www.sec.gov/Archives/edgar/data/829224/000082922423000035/sbux-422023xexhibit991.htm
+FY2023 Q3,2023,3,2023-07-02,2023-08-01,7.0,1.0,6.0,7.0,1.0,6.0,10.0,5.0,4.0,https://www.sec.gov/Archives/edgar/data/829224/000082922423000042/sbux-722023xexhibit991.htm
+FY2023 Q4,2023,4,2023-10-01,2023-11-02,8.0,2.0,6.0,8.0,2.0,6.0,8.0,3.0,4.0,https://www.sec.gov/Archives/edgar/data/829224/000082922423000051/sbux-1012023xexhibit991.htm
+FY2024 Q1,2024,1,2023-12-31,2024-01-30,5.0,1.0,4.0,5.0,1.0,4.0,5.0,3.0,2.0,https://www.sec.gov/Archives/edgar/data/829224/000082922424000011/sbux-12312023xexhibit991.htm
+FY2024 Q2,2024,2,2024-03-31,2024-04-30,-3.0,-7.0,4.0,-3.0,-7.0,4.0,-4.0,-6.0,2.0,https://www.sec.gov/Archives/edgar/data/829224/000082922424000023/sbux-3312024xexhibit991.htm
+FY2024 Q3,2024,3,2024-06-30,2024-07-30,-2.0,-6.0,4.0,-2.0,-6.0,3.0,-3.0,-5.0,2.0,https://www.sec.gov/Archives/edgar/data/829224/000082922424000041/sbux-6302024xexhibit991.htm
+FY2024 Q4,2024,4,2024-09-29,2024-10-30,-6.0,-10.0,4.0,-6.0,-10.0,4.0,-7.0,-8.0,2.0,https://www.sec.gov/Archives/edgar/data/829224/000082922424000051/sbux-9292024xexhibit991.htm
+FY2025 Q1,2025,1,2024-12-29,2025-01-28,-4.0,-8.0,4.0,-4.0,-8.0,4.0,-4.0,-6.0,3.0,https://www.sec.gov/Archives/edgar/data/829224/000082922425000013/sbux-12292024xexhibit991.htm
+FY2025 Q2,2025,2,2025-03-30,2025-04-29,-2.0,-4.0,3.0,-1.0,-4.0,3.0,-1.0,-2.0,1.0,https://www.sec.gov/Archives/edgar/data/829224/000082922425000033/sbux-03302025xexhibit991.htm
+FY2025 Q3,2025,3,2025-06-29,2025-07-29,-2.0,-4.0,2.0,-2.0,-3.0,1.0,-2.0,-2.0,1.0,https://www.sec.gov/Archives/edgar/data/829224/000082922425000057/sbux-06292025xexhibit991.htm
+FY2025 Q4,2025,4,2025-09-28,2025-10-29,0.0,-1.0,1.0,0.0,-1.0,1.0,1.0,1.0,,https://www.sec.gov/Archives/edgar/data/829224/000082922425000074/sbux-09282025xexhibit991.htm
+FY2026 Q1,2026,1,2025-12-28,2026-01-28,4.0,3.0,1.0,4.0,3.0,1.0,4.0,3.0,1.0,https://www.sec.gov/Archives/edgar/data/829224/000082922426000010/sbux-12282025xearningsrele.htm
+FY2026 Q2,2026,2,2026-03-29,2026-04-28,7.1,4.3,2.7,7.1,4.4,2.6,6.2,3.8,2.3,https://www.sec.gov/Archives/edgar/data/829224/000082922426000078/sbux-03292026xearningsrele.htm
+FY2026 Q3,2026,3,2026-06-28,2026-07-29,7.9,4.2,3.6,8.1,4.5,3.5,7.9,4.2,3.5,https://www.sec.gov/Archives/edgar/data/829224/000082922426000129/sbux-06282026xearningsrele.htm

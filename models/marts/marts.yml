@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: fct_price_volume
+    description: 분기별 매출 = 주문 건수 + 객단가 분해 (queries.sql Q1, Q3)
+    columns:
+      - name: fiscal_quarter
+        data_tests: [unique, not_null]
+  - name: agg_price_hiding_volume
+    description: 주문 감소 + 객단가 상승 분기 요약 (queries.sql Q2)
+  - name: agg_vs_fy2023
+    description: FY2023 같은 분기 대비 누적 매출·주문·객단가 변화 (queries.sql Q4)

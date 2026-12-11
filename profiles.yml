@@ -1,0 +1,9 @@
+# dbt 접속 설정. 프로젝트 폴더에 두었으므로 dbt를 이 폴더에서 실행하면 자동으로 읽습니다.
+# starbucks.duckdb 는 DBeaver가 잠그고 있을 수 있어서, dbt 결과는 별도 파일에 씁니다.
+starbucks:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: starbucks_dbt.duckdb
+      threads: 4

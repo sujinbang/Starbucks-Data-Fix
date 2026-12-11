@@ -1,0 +1,8 @@
+# 분석·대시보드용 (.venv, Python 3.9+)
+dbt-core==1.10.23
+dbt-duckdb==1.10.0
+duckdb==1.4.5
+pandas==2.3.3
+plotly==7.1.0
+streamlit==1.50.0
+# Airflow 는 의존성이 많아 별도 환경(.venv-airflow, Python 3.10~3.13)에 설치 → README 참고
